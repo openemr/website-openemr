@@ -1,5 +1,5 @@
 ---
-title: <a href="https://www.zeffy.com/en-US/donation-form/donate-to-onc--2026">Fund OpenEMR Certification Together</a>
+title: <a href="https://www.zeffy.com/en-US/donation-form/support-openemr">Support OpenEMR Together</a>
 subtitle: The world's leading open-source medical record software.
 billboard:
   cards:
