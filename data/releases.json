@@ -686,5 +686,11 @@
         "sha": "c1b2b8bcbe91aa81858f7ba8b25c31d9a82639a5",
         "status": "FINAL",
         "released_at": "2026-10-27"
+    },
+    "8.6.0": {
+        "branch": "rel-860",
+        "sha": "0900a6230f1186322dd5c68cb807a58e9eca5aea",
+        "status": "FINAL",
+        "released_at": "2026-12-09"
     }
 }
